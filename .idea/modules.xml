@@ -2,9 +2,13 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/CLASS_1/ArrayList/ArrayList.iml" filepath="$PROJECT_DIR$/CLASS_1/ArrayList/ArrayList.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/CLASS 1.iml" filepath="$PROJECT_DIR$/.idea/CLASS 1.iml" />
       <module fileurl="file://$PROJECT_DIR$/CLASS_1/CLASS_1.iml" filepath="$PROJECT_DIR$/CLASS_1/CLASS_1.iml" />
       <module fileurl="file://$PROJECT_DIR$/LAB 1/LAB 1.iml" filepath="$PROJECT_DIR$/LAB 1/LAB 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CLASS_1/Linked_List/Linked_List.iml" filepath="$PROJECT_DIR$/CLASS_1/Linked_List/Linked_List.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CLASS_1/QUEUE/Queue.iml" filepath="$PROJECT_DIR$/CLASS_1/QUEUE/Queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CLASS_1/Stack/Stack.iml" filepath="$PROJECT_DIR$/CLASS_1/Stack/Stack.iml" />
       <module fileurl="file://$PROJECT_DIR$/CLASS_1/String/String.iml" filepath="$PROJECT_DIR$/CLASS_1/String/String.iml" />
     </modules>
   </component>
